@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>데일리픽 45+ 생활경제 도구·추천 모음</title>
-<meta name="description" content="45+ 생활경제 무료 계산기·유료 계산 키트, 그리고 연금·건보·난방절약·건강·생필품 쿠팡 파트너스 추천 모음 (광고).">
+<meta name="description" content="45+ 생활경제 무료 계산기·2027 무료 키트 2종(건보료·기초연금·연말정산, 0원), 그리고 연금·건보·난방절약·건강·생필품 쿠팡 파트너스 추천 모음 (광고).">
 <meta name="theme-color" content="#0D111D">
 <meta property="og:title" content="데일리픽 45+ 생활경제 추천 모음">
 <meta property="og:description" content="연금·건보·난방·절약·건강·생필품 — 데일리픽이 고른 생활경제 추천 모음 (광고).">
@@ -94,6 +94,37 @@
   section.tools{margin-top:6px; padding-bottom:22px; border-bottom:1.5px solid var(--line);}
   section.tools li.item{border-color:var(--ink);}
   section.tools a.buy{letter-spacing:0;}
+  /* 00 무료 키트 2종 */
+  .free-kits{
+    margin:14px 0 20px; padding:18px 16px 16px; border-radius:var(--radius);
+    background:var(--card); border:2.5px solid var(--ink);
+  }
+  .fk-title{margin:0; font-size:23px; line-height:1.3; font-weight:900; letter-spacing:-.01em;}
+  .fk-title span{color:var(--sub); font-size:18px;}
+  .fk-guide{margin:6px 0 12px; font-size:15px; color:var(--sub); line-height:1.5;}
+  .kit{padding:14px; border:1.5px solid var(--line); border-radius:12px; margin:10px 0 0;}
+  .kit-no{display:inline-block; margin:0 0 4px; padding:2px 10px; border-radius:999px; background:var(--lime); color:#0D111D; font-size:14px; font-weight:900;}
+  .kit h4{margin:2px 0 4px; font-size:19px; line-height:1.35; font-weight:900;}
+  .kit-meta{margin:0 0 10px; font-size:14.5px; color:var(--sub); font-weight:700;}
+  .kit-btns{display:grid; grid-template-columns:1fr 1fr; gap:8px;}
+  a.dl{
+    display:inline-flex; align-items:center; justify-content:center;
+    min-height:50px; padding:0 8px; border-radius:12px;
+    background:var(--accent); color:var(--accent-ink);
+    text-decoration:none; font-size:16.5px; font-weight:900; text-align:center;
+    -webkit-tap-highlight-color:transparent;
+  }
+  a.dl.alt{background:transparent; color:var(--ink); border:1.5px solid var(--ink);}
+  a.dl:active{transform:scale(.985);}
+  a.drive-all{
+    display:flex; align-items:center; justify-content:center; min-height:48px;
+    margin:12px 0 0; border-radius:12px; border:1.5px dashed var(--line);
+    color:var(--ink); text-decoration:none; font-size:15.5px; font-weight:800; text-align:center;
+  }
+  .sub-cta{margin:14px 0 0; padding-top:14px; border-top:1.5px solid var(--line);}
+  .sub-cta p{margin:0 0 10px; font-size:15.5px; color:var(--sub); line-height:1.5;}
+  a.buy.sub{background:#C40000; color:#FFFFFF;}
+  a.buy.sub::after{content:"▶"; font-size:14px;}
 
 </style>
 </head>
@@ -103,7 +134,7 @@
 <header class="hero">
   <p class="brand">DAILYPICK · 데일리픽</p>
   <h1>45+ <span class="hl">생활경제</span><br>추천 모음</h1>
-  <p class="lede">무료 계산기 · 계산 키트, 그리고 연금·건보 · 난방·절약 · 건강 · 생필품 — 데일리픽이 매일 다루는 주제에서 자주 묻는 것만 골랐습니다.</p>
+  <p class="lede">무료 계산기 · 2027 무료 키트 2종(0원), 그리고 연금·건보 · 난방·절약 · 건강 · 생필품 — 데일리픽이 매일 다루는 주제에서 자주 묻는 것만 골랐습니다.</p>
 </header>
 
 <section class="notice" aria-label="광고 대가성 안내">
@@ -127,7 +158,40 @@
 <main>
   <section class="cat tools" id="c0" aria-labelledby="h0c">
     <div class="cat-head"><span class="no">00</span><h2 id="h0c">45+ 생활경제 핵심 도구·키트</h2></div>
-    <p class="why">영상에서 다룬 계산과 체크리스트 — 무료 계산기·블로그, 9,900원 키트, 살림픽 스토어</p>
+    <p class="why">영상에서 다룬 계산과 체크리스트 — 무료 계산기·블로그, 그리고 2027 무료 키트 2종(0원)</p>
+
+    <div class="free-kits" id="free-kits" aria-labelledby="fk-title">
+      <h3 class="fk-title" id="fk-title">🎁 2027 무료 키트 2종 즉시 받기 <span>(0원)</span></h3>
+      <p class="fk-guide">이메일·결제·로그인 필요 없음 · 바로 열기/다운로드 · 일반 정보 참고용(세무·노무·보험 상담 아님)</p>
+
+      <div class="kit">
+        <span class="kit-no">1호</span>
+        <h4>2027 퇴직·은퇴자 건보료·기초연금 셀프 계산 키트</h4>
+        <p class="kit-meta">PDF 9쪽 + 엑셀 3시트 · 2027-01-01 시행 고시 반영</p>
+        <div class="kit-btns">
+          <a class="dl" href="https://drive.google.com/uc?export=download&amp;id=10Nv6P_JLVkOwdxp0g_-5s4JsITEQAlbb" target="_blank" rel="noopener">PDF 무료 다운로드</a>
+          <a class="dl alt" href="https://drive.google.com/uc?export=download&amp;id=17L4x9HuWlwF6oqEchIblOuRDIHz70wuK" target="_blank" rel="noopener">엑셀 무료 다운로드</a>
+        </div>
+      </div>
+
+      <div class="kit">
+        <span class="kit-no">2호</span>
+        <h4>2026년 귀속 연말정산 누락 방지·검산 키트</h4>
+        <p class="kit-meta">PDF 8쪽 + 엑셀 5시트 · 국민연금 4.75% 반영 · 2027.1.15 간소화 대응</p>
+        <div class="kit-btns">
+          <a class="dl" href="https://drive.google.com/uc?export=download&amp;id=1G2ZBRicvKIlwgXlmuchQBze3cmAxQ-bU" target="_blank" rel="noopener">PDF 무료 다운로드</a>
+          <a class="dl alt" href="https://drive.google.com/uc?export=download&amp;id=14remkJftodS_KYxLUUz7MF3omKvZXriL" target="_blank" rel="noopener">엑셀 무료 다운로드</a>
+        </div>
+      </div>
+
+      <a class="drive-all" href="https://drive.google.com/drive/folders/1TfW8Bhtb6pab-OJn4nRDgpfFvL7nlhkq" target="_blank" rel="noopener">구글 드라이브 무료 폴더 전체 보기 →</a>
+
+      <div class="sub-cta">
+        <p>도움 되셨다면 유튜브 데일리픽 구독으로 새 법령·혜택 소식 받아 보세요</p>
+        <a class="buy sub" href="https://www.youtube.com/@%EB%8D%B0%EC%9D%BC%EB%A6%AC%ED%94%BD-o2k?sub_confirmation=1" target="_blank" rel="noopener">유튜브 데일리픽 구독하기</a>
+      </div>
+    </div>
+
     <ul class="items">
       <li class="item">
         <h3>무료 생활계산기 14종 (살림계산)</h3>
@@ -140,12 +204,6 @@
         <p>2027 최저임금·연말정산·자동차세 연납처럼 헷갈리는 세금·지원금 제도를 예시 숫자로 풀어 쓴 글을 모았습니다.</p>
         <p class="pick">무료 글 · 생활경제 해설</p>
         <a class="buy" href="https://salrimcalc.blogspot.com/" target="_blank" rel="noopener noreferrer">블로그 글 보기</a>
-      </li>
-      <li class="item">
-        <h3>2027 퇴직·은퇴자 건보료·기초연금 셀프 계산 키트</h3>
-        <p>공시가·소득만 넣으면 내 건보료와 기초연금 가능성이 바로 보이는 PDF 9쪽 + 자동계산 엑셀 3시트.</p>
-        <p class="pick">유료 9,900P (정가 14,900P) · 포스타입 결제</p>
-        <a class="buy" href="https://www.postype.com/@dailypick-life/post/23984518" target="_blank" rel="noopener">키트 보러 가기</a>
       </li>
       <li class="item">
         <h3>살림픽. 스마트스토어 (생활용품)</h3>
@@ -284,14 +342,14 @@
     <p><b>안내</b> — 이 목록은 데일리픽 영상에서 다루는 생활경제 주제를 바탕으로 카테고리만 고른 것입니다. 특정 브랜드·제품을 보증하지 않으며, 가격·배송·후기·재고는 쿠팡 상품 페이지를 기준으로 확인해 주세요.</p>
     <p>버튼을 누르면 쿠팡 상품 페이지(01번 첫 두 슬롯) 또는 해당 검색어의 쿠팡 검색 결과 페이지가 새 탭으로 열립니다.</p>
     <p>건강 관련 용품은 의약품·의료기기가 아니며 질환의 진단·치료를 대신하지 않습니다. 복용·사용 전 전문가와 상담하세요.</p>
-    <p><b>00번 도구·키트</b> — 무료 계산기·살림계산 블로그와 유료 키트는 쿠팡 파트너스 링크가 아니라 데일리픽이 직접 만든 도구·상품입니다. 키트 결제·환불은 포스타입에서 처리되며, 계산 결과와 키트 내용은 2026년 12월 공개 기준 일반 정보(투자·세무 자문 아님)입니다. <b>살림픽 스마트스토어</b>는 데일리픽이 자체 운영하는 스마트스토어이며 쿠팡 파트너스가 아닙니다. 상품 결제·배송·환불은 스마트스토어에서 처리됩니다.</p>
+    <p><b>00번 도구·키트</b> — 무료 계산기·살림계산 블로그와 2027 무료 키트 2종은 쿠팡 파트너스 링크가 아니라 데일리픽이 직접 만든 도구·자료입니다. 무료 키트는 구글 드라이브 공개 링크로 바로 받을 수 있으며 결제·회원가입·이메일 입력이 필요 없습니다. 계산 결과와 키트 내용은 2026년 12월 31일 공개 자료 기준 일반 정보(투자·세무 자문 아님)이며, 개별 조건에 따라 달라질 수 있습니다. <b>살림픽 스마트스토어</b>는 데일리픽이 자체 운영하는 스마트스토어이며 쿠팡 파트너스가 아닙니다. 상품 결제·배송·환불은 스마트스토어에서 처리됩니다.</p>
   </div>
 
 </main>
 
 <footer>
   <p class="disc">이 페이지는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
-  <p>운영: 데일리픽(@데일리픽-o2k) · 최종 업데이트 2026-12-26</p>
+  <p>운영: 데일리픽(@데일리픽-o2k) · 최종 업데이트 2027-01-02</p>
 </footer>
 
 </div>
